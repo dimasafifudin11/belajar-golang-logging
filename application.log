@@ -1,0 +1,6 @@
+time="2025-08-01T07:32:51+07:00" level=info msg="Hello Logging"
+time="2025-08-01T07:32:51+07:00" level=warning msg="Hello Logging"
+time="2025-08-01T07:32:51+07:00" level=error msg="Hello Logging"
+time="2025-08-01T07:32:58+07:00" level=info msg="Hello Logging"
+time="2025-08-01T07:32:58+07:00" level=warning msg="Hello Logging"
+time="2025-08-01T07:32:58+07:00" level=error msg="Hello Logging"
